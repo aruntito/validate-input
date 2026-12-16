@@ -39,7 +39,7 @@ Use validate-input when building forms, APIs, uploads, webhooks or anything acce
 
 **Who:** Anyone doing this work with an AI agent, especially when building forms, APIs, uploads, webhooks or anything accepting user or third-party data, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Validate type, length, range and format server-side; client checks are UX, not security. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Validate type, length, range and format server-side; client checks are UX, not security. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when building forms, APIs, uploads, webhooks or anything accepting user or third-party data. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in validate input must leave evidence the next b
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are building forms, APIs, uploads, webhooks or anything accepting user or third-party data. A careful run:
 
-1. Validate type, length, range and format server-side; client checks are UX, not security.
-2. Allowlist over blocklist: define what is valid, reject everything else.
-3. Parameterise queries always; never build SQL, shell or HTML by string mixing.
-4. Uploads: check type by content, cap size, rename files, serve from isolated storage.
-5. Encode output for its context: HTML, URL, JSON each have different rules.
-6. Fail closed with a plain error; never partially process invalid input.
+1. Validate type, length, range and format server-side; client checks are UX, not security.. Evidence noted before moving on.
+2. Allowlist over blocklist: define what is valid, reject everything else.. Evidence noted before moving on.
+3. Parameterise queries always; never build SQL, shell or HTML by string mixing.. Evidence noted before moving on.
+4. Uploads: check type by content, cap size, rename files, serve from isolated storage.. Evidence noted before moving on.
+5. Encode output for its context: HTML, URL, JSON each have different rules.. Evidence noted before moving on.
+6. Fail closed with a plain error; never partially process invalid input.. Evidence noted before moving on.
 
-The output is the validate input result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the validate-input result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- The frontend is a suggestion; the server is the law.
-- Injection bugs are validation bugs wearing a costume.
-- Teach the reflex: allowlist at the boundary, encode on output.
+- Ignoring this rule: the frontend is a suggestion; the server is the law.
+- Ignoring this rule: injection bugs are validation bugs wearing a costume.
+- Ignoring this rule: teach the reflex: allowlist at the boundary, encode on output.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the validate input result plus its evidence trail: checked, change
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 484 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 483 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for validate input: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the validate input work finished, proof it was checked live,
 
 ## Common mistakes
 
-- The frontend is a suggestion; the server is the law.
-- Injection bugs are validation bugs wearing a costume.
-- Teach the reflex: allowlist at the boundary, encode on output.
+- Rushing past step 1 (validate type, length, range and format server-side; client checks are UX, not security.) because the output already looks finished.
+- Rushing past step 2 (allowlist over blocklist: define what is valid, reject everything else.) because the output already looks finished.
+- Rushing past step 3 (parameterise queries always; never build SQL, shell or HTML by string mixing.) because the output already looks finished.
 
 ## If it goes wrong
 
