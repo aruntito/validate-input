@@ -1,6 +1,6 @@
 # validate-input
 
-Validate and sanitise every input at the boundary. Use when building forms, APIs, uploads, webhooks or anything accepting user or third-party data. Covers validate type, length, range and format server-side; allowlist over blocklist; parameterise queries always; uploads. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+Validate and sanitise every input at the boundary. Use when building forms, APIs, uploads, webhooks or anything accepting user or third-party data. Covers validate type, length, range and format server-side; allowlist over blocklist; parameterise queries always; uploads. For anyone doing validate input with an AI agent who wants it right first time.
 
 Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
@@ -68,12 +68,12 @@ Read it top to bottom. Each box in validate input must leave evidence the next b
 
 Scenario: you are building forms, APIs, uploads, webhooks or anything accepting user or third-party data. A careful run:
 
-1. Validate type, length, range and format server-side; client checks are UX, not security.. Evidence noted before moving on.
-2. Allowlist over blocklist: define what is valid, reject everything else.. Evidence noted before moving on.
-3. Parameterise queries always; never build SQL, shell or HTML by string mixing.. Evidence noted before moving on.
-4. Uploads: check type by content, cap size, rename files, serve from isolated storage.. Evidence noted before moving on.
-5. Encode output for its context: HTML, URL, JSON each have different rules.. Evidence noted before moving on.
-6. Fail closed with a plain error; never partially process invalid input.. Evidence noted before moving on.
+1. Validate type, length, range and format server-side; client checks are UX, not security..
+2. Allowlist over blocklist: define what is valid, reject everything else..
+3. Parameterise queries always; never build SQL, shell or HTML by string mixing..
+4. Uploads: check type by content, cap size, rename files, serve from isolated storage..
+5. Encode output for its context: HTML, URL, JSON each have different rules..
+6. Fail closed with a plain error; never partially process invalid input..
 
 The output is the validate-input result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -85,12 +85,12 @@ The output is the validate-input result plus its evidence trail: checked, change
 
 ## Finish checklist
 
-- [ ] Validate type length range and format serv
-- [ ] Allowlist over blocklist
-- [ ] Parameterise queries always
-- [ ] Uploads
-- [ ] Encode output for its context
-- [ ] Fail closed with a plain error
+- [ ] Validate type, length, range and format server-side; client checks are UX, not security
+- [ ] Allowlist over blocklist: define what is valid, reject everything else
+- [ ] Parameterise queries always; never build SQL, shell or HTML by string mixing
+- [ ] Uploads: check type by content, cap size, rename files, serve from isolated storage
+- [ ] Encode output for its context: HTML, URL, JSON each have different rules
+- [ ] Fail closed with a plain error; never partially process invalid input
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -105,7 +105,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 483 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 351 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for validate input: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -156,8 +156,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After validate-input: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: validate type, length, range and format server-side; client checks are UX, not security skipped, output looks finished, mistakes surface late.
+After validate-input: fail closed with a plain error; never partially process invalid input is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 
