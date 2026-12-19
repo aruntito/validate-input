@@ -4,7 +4,7 @@ description: "Validate and sanitise every input at the boundary. Use when buildi
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.7.0"
 ---
 
 # Input Validation
@@ -25,6 +25,10 @@ All input is hostile until proven otherwise, including from your own frontend.
 - The frontend is a suggestion; the server is the law.
 - Injection bugs are validation bugs wearing a costume.
 - Teach the reflex: allowlist at the boundary, encode on output.
+
+## Security reflex
+
+Trust nothing at the boundary. Allowlist type, length, range and format server-side, parameterise queries, encode on output.
 
 ## When to use this
 
