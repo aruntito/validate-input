@@ -1,6 +1,6 @@
 # Portability: same skill, different install per AI
 
-These skills are written once as plain Markdown (`SKILL.md` with YAML frontmatter, following the open Agent Skills specification) so the **content** works across agents.
+All 99 skills in this kit are written once as plain Markdown (`SKILL.md` with YAML frontmatter, following the open Agent Skills specification) so the **content** works across agents.
 
 Installation is **not** globally the same. Each AI has its own skills folder, upload flow or invocation style. Use the route for your AI below; do not copy one agent's path into another and expect it to load.
 
