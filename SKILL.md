@@ -47,11 +47,11 @@ Use validate-input when building forms, APIs, uploads, webhooks or anything acce
 
 **When:** Use it when building forms, APIs, uploads, webhooks or anything accepting user or third-party data. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Enforce it at the server boundary for forms, APIs, webhooks and uploads, in parameterised queries, in isolated file storage with renamed uploads, and in output encoded for HTML, URL or JSON as the context demands. Client-side checks are user experience, never the proof.
 
 **Why yes:** Because the frontend is a suggestion; the server is the law, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** Static content that accepts no user or third-party data has little to validate. Relying on the frontend, a blocklist or string-built queries anywhere real input arrives invites injection and partial processing of invalid data, which is a security bug, not a shortcut.
 
 ## Diagram
 
